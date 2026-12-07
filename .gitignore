@@ -1,0 +1,70 @@
+# ============================
+# Visual Studio / IDE
+# ============================
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# ============================
+# .NET / Build 产物
+# ============================
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.pidb
+*.booproj
+*.svclog
+*.scc
+
+# ============================
+# NuGet
+# ============================
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+*.snupkg
+**/[Pp]ackages/**/lib/*
+**/[Pp]ackages/**/content/*
+**/[Pp]ackages/**/contentFiles/*
+**/[Pp]ackages/**/tools/*
+
+# ============================
+# 构建输出（WinForms 发布）
+# ============================
+publish/
+*.exe
+*.dll
+*.pdb
+*.exp
+*.lib
+*.ilk
+
+# ============================
+# 系统文件
+# ============================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ============================
+# 缓存
+# ============================
+*.cache
+*.tmp
+*.bak
+*.log
